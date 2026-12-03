@@ -1,12 +1,18 @@
-# GitHub Basics
+# DevOps Basics
 
-## What is GitHub?
-GitHub is a cloud-based platform
-used to host and collaborate on Git repositories.
+## What is DevOps?
+DevOps is a combination of Development
+and Operations.
 
-## Important Concepts
-- Repository
-- README
-- Branch
-- Pull Request
-- Issues
+## Benefits
+- Faster software delivery
+- Automation
+- Continuous integration
+- Continuous deployment
+
+## DevOps Tools
+- Git
+- GitHub
+- Docker
+- Jenkins
+- Kubernetes
